@@ -36,7 +36,7 @@ class OrderSummaryCard extends StatelessWidget {
   final int handlingFeePaise;
   final int rainFeePaise;
 
-  /// Paid from the m2d wallet; shown as a deduction when above zero.
+  /// Paid from the M2D wallet; shown as a deduction when above zero.
   final int walletAppliedPaise;
 
   /// Coupon used and what it takes off; the row shows when above zero.
@@ -97,7 +97,7 @@ class OrderSummaryCard extends StatelessWidget {
               _row('Order total', formatPaise(totalPaise)),
               const SizedBox(height: 10),
               _row(
-                'm2d wallet',
+                'M2D wallet',
                 '- ${formatPaise(walletAppliedPaise)}',
                 valueColor: AppColors.success,
               ),

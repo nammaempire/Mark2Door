@@ -44,7 +44,7 @@ class InviteScreen extends ConsumerWidget {
                 color: AppColors.primary,
               ),
               title: const Text(
-                'm2d wallet',
+                'M2D wallet',
                 style: TextStyle(fontWeight: FontWeight.w600),
               ),
               subtitle: Text('${formatPaise(wallet.balancePaise)} to spend'),
@@ -97,7 +97,7 @@ class InviteScreen extends ConsumerWidget {
             '1. Share your code with friends who are new to mart2door.\n'
             '2. They enter it here before placing their first order.\n'
             '3. When their first order is delivered, it counts for you.\n'
-            '4. Rewards are added to your m2d wallet and can be used on any '
+            '4. Rewards are added to your M2D wallet and can be used on any '
             'order.',
           ),
         ],
@@ -144,7 +144,7 @@ class _Hero extends StatelessWidget {
           const SizedBox(height: 4),
           Text(
             'Invite friends. Get ${formatPaise(ReferralRules.rewardPaise)} '
-            'in your m2d wallet at each step, as their first orders are '
+            'in your M2D wallet at each step, as their first orders are '
             'delivered.',
             style: const TextStyle(
               fontSize: 13,

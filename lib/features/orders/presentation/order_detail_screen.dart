@@ -344,7 +344,7 @@ class _CancelOrderState extends ConsumerState<_CancelOrder> {
     return [
       if (o.walletAppliedPaise > 0)
         '${formatPaise(o.walletAppliedPaise)} will be returned to your '
-            'm2d wallet.',
+            'M2D wallet.',
       if (paidOnline)
         '${formatPaise(o.payablePaise)} paid online will be refunded to the '
             'account you paid from.',

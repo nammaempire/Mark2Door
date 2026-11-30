@@ -308,7 +308,7 @@ Future<Uint8List> buildInvoicePdf(Order order, StoreSettings store) async {
                   pw.Divider(color: line, thickness: 0.8),
                   amountRow('Total', order.totalPaise, bold: true),
                   if (order.walletAppliedPaise > 0) ...[
-                    amountRow('Paid from m2d wallet',
+                    amountRow('Paid from M2D wallet',
                         -order.walletAppliedPaise),
                     amountRow(
                       paid || order.status == OrderStatus.delivered

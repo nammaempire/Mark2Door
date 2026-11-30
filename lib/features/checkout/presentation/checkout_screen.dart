@@ -44,7 +44,7 @@ class _CheckoutScreenState extends ConsumerState<CheckoutScreen> {
   Address? _savedPinFor;
   PaymentMethod _method = PaymentMethod.online;
 
-  /// Off until the shopper ticks "Use m2d wallet".
+  /// Off until the shopper ticks "Use M2D wallet".
   bool _useWallet = false;
 
   final _couponController = TextEditingController();
@@ -422,13 +422,13 @@ class _CheckoutScreenState extends ConsumerState<CheckoutScreen> {
                         onApply: _applyingCoupon ? null : _useCoupon,
                       ),
                     if (walletBalance > 0) ...[
-                      const SectionLabel('m2d wallet'),
+                      const SectionLabel('M2D wallet'),
                       Card(
                         child: CheckboxListTile(
                           key: const ValueKey('use-wallet-checkbox'),
                           controlAffinity: ListTileControlAffinity.leading,
                           title: const Text(
-                            'Use m2d wallet',
+                            'Use M2D wallet',
                             style: TextStyle(fontWeight: FontWeight.w600),
                           ),
                           subtitle: Text(

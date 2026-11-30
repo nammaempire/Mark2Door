@@ -171,7 +171,7 @@ class Order {
   final String? couponCode;
   final int couponDiscountPaise;
 
-  /// Part of [totalPaise] paid from the shopper's m2d wallet.
+  /// Part of [totalPaise] paid from the shopper's M2D wallet.
   final int walletAppliedPaise;
   final Address address;
   final PaymentMethod paymentMethod;

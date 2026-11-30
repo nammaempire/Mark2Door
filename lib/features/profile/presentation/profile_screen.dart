@@ -104,7 +104,7 @@ class ProfileScreen extends ConsumerWidget {
                 ListTile(
                   key: const ValueKey('wallet-tile'),
                   leading: const Icon(Icons.account_balance_wallet_outlined),
-                  title: const Text('m2d wallet'),
+                  title: const Text('M2D wallet'),
                   subtitle: Text(formatPaise(walletBalance)),
                   trailing: const Icon(Icons.chevron_right_rounded),
                   onTap: () => context.push(Routes.wallet),

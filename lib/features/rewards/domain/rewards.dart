@@ -26,7 +26,7 @@ abstract final class ReferralRules {
   }
 }
 
-/// A shopper's m2d wallet (`wallets/{uid}`).
+/// A shopper's M2D wallet (`wallets/{uid}`).
 @immutable
 class Wallet {
   const Wallet({

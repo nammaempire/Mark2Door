@@ -11,7 +11,7 @@ abstract interface class CustomerProfileRepository {
   Future<void> saveName(AppUser user, String name);
 
   /// Removes what the app keeps about the shopper's account: their profile
-  /// and their m2d wallet. Past orders stay with the store as sales records.
+  /// and their M2D wallet. Past orders stay with the store as sales records.
   Future<void> deleteData(AppUser user);
 }
 

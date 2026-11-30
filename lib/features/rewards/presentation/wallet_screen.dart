@@ -9,7 +9,7 @@ import '../../cart/presentation/bill_summary.dart';
 import '../application/rewards_providers.dart';
 import '../domain/rewards.dart';
 
-/// m2d wallet: the balance and everything that went in or out.
+/// M2D wallet: the balance and everything that went in or out.
 class WalletScreen extends ConsumerWidget {
   const WalletScreen({super.key});
 
@@ -20,7 +20,7 @@ class WalletScreen extends ConsumerWidget {
     final palette = context.palette;
 
     return Scaffold(
-      appBar: AppBar(title: const Text('m2d wallet')),
+      appBar: AppBar(title: const Text('M2D wallet')),
       body: Column(
         children: [
           Container(
@@ -55,7 +55,7 @@ class WalletScreen extends ConsumerWidget {
                 ),
                 const SizedBox(height: 6),
                 const Text(
-                  'Switch on "Use m2d wallet" at checkout to pay with it.',
+                  'Switch on "Use M2D wallet" at checkout to pay with it.',
                   style: TextStyle(fontSize: 13, color: Color(0xE6FFFFFF)),
                 ),
               ],

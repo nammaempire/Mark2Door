@@ -15,7 +15,7 @@ import '../application/customer_name.dart';
 
 /// Deletes the shopper's account after they confirm and re-enter an OTP.
 ///
-/// Removes the login, the profile (name), the m2d wallet and everything
+/// Removes the login, the profile (name), the M2D wallet and everything
 /// saved on this phone. Past orders stay with the store as sales records,
 /// no longer tied to a login. The router returns to the login page once
 /// the session ends.
@@ -35,7 +35,7 @@ Future<void> deleteCustomerAccount(BuildContext context) async {
       content: const Text(
         'This cannot be undone.\n\n'
         '• Your login, name and saved addresses are removed.\n'
-        '• Any m2d wallet balance and invite progress are lost.\n'
+        '• Any M2D wallet balance and invite progress are lost.\n'
         '• You will no longer see your past orders. The store keeps its '
         'order records.\n\n'
         'Orders already on the way will still be delivered.',
