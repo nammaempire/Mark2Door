@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mart2door/app.dart';
-import 'package:mart2door/core/providers.dart';
 import 'package:mart2door/core/storage/local_store.dart';
 import 'package:mart2door/features/requests/product_requests.dart';
 import 'package:shared_preferences/shared_preferences.dart';

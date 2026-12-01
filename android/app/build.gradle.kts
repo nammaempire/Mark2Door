@@ -59,6 +59,8 @@ android {
 
     buildTypes {
         release {
+            // Extra keep rules for the Razorpay payment screen.
+            proguardFiles("proguard-rules.pro")
             signingConfig = if (keystorePropertiesFile.exists()) {
                 signingConfigs.getByName("release")
             } else {
